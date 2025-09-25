@@ -95,3 +95,32 @@ To learn more about React Native, take a look at the following resources:
 - [Learn the Basics](https://reactnative.dev/docs/getting-started) - a **guided tour** of the React Native **basics**.
 - [Blog](https://reactnative.dev/blog) - read the latest official React Native **Blog** posts.
 - [`@facebook/react-native`](https://github.com/facebook/react-native) - the Open Source; GitHub **repository** for React Native.
+
+
+# ContactManagerApp
+
+A React Native Contact Management App demonstrating mastery of core components.
+
+## Features
+
+- **Contact List with Search:** Filter contacts in real-time.  
+- **Add/Edit Contacts:** Forms with validation.  
+- **Contact Details:** Display contact info and avatar image.  
+- **Favorite Toggle:** Mark contacts as favorite with smooth UI update.  
+- **Accessibility Compliance:** Inputs and buttons have labels and hints.  
+- **Performance Optimizations:** FlatList for large contact lists, memoized components.
+
+## Prerequisites
+
+- Node.js >= 18.x  
+- React Native CLI  
+- Android Studio with an emulator or a connected device  
+
+## Installation
+
+1. Clone the repository:
+
+```bash
+git clone <your-repo-url>
+cd ContactManagerApp
+
